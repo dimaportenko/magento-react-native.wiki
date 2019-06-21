@@ -1,1 +1,1 @@
-todo: add step by step tutorial
+I have send you the instructions on github issue to update the wiki
