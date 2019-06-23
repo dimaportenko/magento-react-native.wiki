@@ -4,7 +4,7 @@
 
    ![Step 1](./images/integrations/1.png)
 
-2. Click on `Add New integrations` button to display the New Integration page.
+2. Click on `Add New integration` button to display the New Integration page.
 
    ![Step 2](./images/integrations/2.png)
 
@@ -52,7 +52,7 @@
 
 > Note: The images `wysiwyg/home/home-main.jpg`, `wysiwyg/home/home-t-shirts.png`, `wysiwyg/home/home-eco.jpg` were upload in magento manually before this step
 > and category id `30` and `31` are actual category id
-4. save your block 
+4. Save your block 
 
    ![Step 4](./images/cms_block/4.png)
 
@@ -82,15 +82,15 @@
 
    ![Step 4](./images/installation/4.png)
 
-5. set Access Token from Integration you created to `access_token` param in `magento.js`
+5. Replace `access_token` parameter in `magento.js` to Access Token from Integration you created.
 
    ![Step 5](./images/installation/5.png)
 
-6. Replace `home_cms_block_id` parameter in `magento.js` with the cms block id you created
+6. Replace `home_cms_block_id` parameter in `magento.js` with the cms block id you created.
 
    ![Step 6](./images/installation/6.png)
 
-7. Run the project
+7. Run the project.
 
     ```bash
     # for iOS
