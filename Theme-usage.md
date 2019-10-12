@@ -8,12 +8,6 @@ Major components are
 - `dimens.js` - component custom width/height are defined here
 - `theme.js` - combine `colors.js`, `typography.js`, `spacing.js` & `dimens.js` into single module
 
-**Does this close any currently open issues?**
-close #75 
-
-**Any other comments?**
-Please read the guide how to use `theme` module at the end before merging pull request.
-
 # Guide: How to use theme module in the APP
 
 ## Access theme using react `Context` from Theme Module
