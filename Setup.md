@@ -74,6 +74,9 @@
 
     ```bash
     npm install
+    // only for iOS
+    cd ios
+    pod install
     ```
 
 3. Rename `src/config/magento-sample.js` file  to `src/config/magento.js`
