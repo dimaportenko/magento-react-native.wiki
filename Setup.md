@@ -74,7 +74,7 @@
 
     ```bash
     npm install
-    // only for iOS
+    # only for iOS
     cd ios
     pod install
     ```
