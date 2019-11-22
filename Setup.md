@@ -50,8 +50,10 @@
 
    ![Step 3](./images/cms_block/3.png)
 
-> Note: The images `wysiwyg/home/home-main.jpg`, `wysiwyg/home/home-t-shirts.png`, `wysiwyg/home/home-eco.jpg` were upload in magento manually before this step
-> and category id `30` and `31` are actual category id
+> Note: The images `wysiwyg/home/home-main.jpg`, `wysiwyg/home/home-t-shirts.png`, `wysiwyg/home/home-eco.jpg` were upload in magento manually before this step and category id `30` and `31` are actual category id
+
+> If you are having trouble with image slider, follow this guide to [Configure Home Page Image Slider](../Configure-Home-Image-Slider)
+
 4. Save your block 
 
    ![Step 4](./images/cms_block/4.png)
