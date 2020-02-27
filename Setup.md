@@ -106,3 +106,9 @@
     # for android
     react-native run-android
     ```
+
+8. Persist application data. 
+   ```
+   go to 'src/store/index.js'
+   remove 'persistor.purge();'
+   ````
