@@ -75,7 +75,7 @@
 2. Install dependencies
 
     ```bash
-    npm install
+    yarn install
     # only for iOS
     cd ios
     pod install
